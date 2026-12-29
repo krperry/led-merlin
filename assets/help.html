@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Merlin help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Merlin help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Merlin by ear</a></li>
+</ul>
+</nav>
+<p>Parker Brothers' Merlin of 1978, made again for blind and sighted players. You can play it entirely by ear. Sighted players get the red machine with its eleven lights. Both play the same games by the same rules.</p>
+<p>All six games are here: Tic-Tac-Toe, Music Machine, Echo, Blackjack 13, Magic Square and Mindbender. Then there are newer puzzles.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-merlin/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<h3 id="tic-tac-toe">Tic-Tac-Toe</h3>
+<p>Your squares are the buttons 1 to 9. Get three in a row before Merlin does. Your squares blink, and Merlin's are steady.</p>
+<p>Press a square, then press C for Merlin's turn. To let Merlin start, press C first. Button 10 blinks while the board is empty.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">0 to 9</th><td>Press that button</td></tr>
+<tr><th scope="row">Minus or T</th><td>Press button 10</td></tr>
+<tr><th scope="row">N, then 1 to 6</th><td>New Game: choose another of the six</td></tr>
+<tr><th scope="row">M</th><td>Same Game: start this one again</td></tr>
+<tr><th scope="row">H</th><td>Hit Me</td></tr>
+<tr><th scope="row">C</th><td>Computer Turn</td></tr>
+<tr><th scope="row">L</th><td>The lights</td></tr>
+<tr><th scope="row">S</th><td>Where you are in the game</td></tr></tbody></table>
+<h3 id="music-machine">Music Machine</h3>
+<p>Play a tune of up to 48 notes, and Merlin plays it back. Buttons 2 to 9 are do, re, mi, fa, sol, la, ti, do. Button 1 is a low sol, 10 is a high re, and 0 is a rest.</p>
+<p>Press C to hear your tune, as often as you like. After that you can play along, but nothing more is learned. M clears the tune.</p>
+<p>The keys are the same as above.</p>
+<h3 id="echo">Echo</h3>
+<p>Merlin plays a tune, and you play it back. First press 1 to 9 for the number of notes. Press C to hear the tune.</p>
+<p>Then press the same buttons in the same order. A wrong button buzzes, and you go on with the next note. At the end you see how many you got wrong.</p>
+<p>C plays the tune again and lets you start over. Learn the sounds, in Help, has the note of each button.</p>
+<p>The keys are the same as above.</p>
+<h3 id="blackjack-13">Blackjack 13</h3>
+<p>Get closer to 13 than Merlin, but not over it. There are ten cards, 1 to 10, and each is there only once. You both start with one card. Yours blinks, and Merlin's is steady.</p>
+<p>H is Hit Me: one more card. C is Computer Turn: you stay, and Merlin draws until it has 10 or more. Over 13 is a bust, and that loses at once.</p>
+<p>You start with 5 chips, and each hand is worth one. M deals the next hand and first shows your chips. With 10 chips you have broken the bank. With none, Merlin has.</p>
+<p>The keys are the same as above.</p>
+<h3 id="magic-square">Magic Square</h3>
+<p>Make a square of light: 1, 2, 3, 4, 6, 7, 8 and 9 on, and 5, in the middle, off. Every button turns some lights over: those that are on go off, and those that are off go on.</p>
+<p>A corner turns its corner of four lights. Button 1 turns 1, 2, 4 and 5. The middle of a side turns its whole side. Button 2 turns 1, 2 and 3. Button 5 turns a cross: 2, 4, 5, 6 and 8.</p>
+<p>The order of the presses never matters, and pressing a button twice changes nothing. If all lights are off, button 10 blinks.</p>
+<p>The keys are the same as above.</p>
+<h3 id="mindbender">Mindbender</h3>
+<p>Merlin hides a number, and you find it. First press 1 to 9 for how many digits it has. The digits are 1 to 9 and may repeat.</p>
+<p>Then type a guess of that length. A blinking light is a digit in the right place. A steady light is a digit that belongs in another place. If there are none, button 10 blinks.</p>
+<p>The lights start at button 1, so they only count. They do not tell which digits are right. When all of them blink, you have it.</p>
+<p>G tells your last guesses. The machine left it to you to write them down.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">0 to 9</th><td>Press that button</td></tr>
+<tr><th scope="row">Minus or T</th><td>Press button 10</td></tr>
+<tr><th scope="row">N, then 1 to 6</th><td>New Game: choose another of the six</td></tr>
+<tr><th scope="row">M</th><td>Same Game: start this one again</td></tr>
+<tr><th scope="row">H</th><td>Hit Me</td></tr>
+<tr><th scope="row">C</th><td>Computer Turn</td></tr>
+<tr><th scope="row">L</th><td>The lights</td></tr>
+<tr><th scope="row">S</th><td>Where you are in the game</td></tr>
+<tr><th scope="row">G</th><td>Your guesses</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-games">The original games</h3>
+<ul><li><strong>Tic-Tac-Toe:</strong> three in a row against Merlin</li>
+<li><strong>Music Machine:</strong> play a tune and hear it again</li>
+<li><strong>Echo:</strong> repeat a tune of 1 to 9 notes</li>
+<li><strong>Blackjack 13:</strong> closer to 13 than Merlin, for chips</li>
+<li><strong>Magic Square:</strong> turn lights over until they make a square</li>
+<li><strong>Mindbender:</strong> find a secret number</li></ul>
+<p>Options:</p>
+<ul><li><strong>Speed of the machine:</strong> regular; slow; slowest. At first regular. How fast its lights and tunes go.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Four in a line:</strong> a longer Tic-Tac-Toe on a bigger grid, against the computer</li>
+<li><strong>Four in a line, two players:</strong> the same for two people</li>
+<li><strong>Signal recall:</strong> a row of signals that grows</li>
+<li><strong>Signal recall, backward:</strong> the same, with the last signal first</li>
+<li><strong>Light switch:</strong> make all squares dark</li>
+<li><strong>Number target:</strong> keep or skip numbers to reach a target</li>
+<li><strong>Signal paths:</strong> find a way over the numbers 1, 2, 3</li>
+<li><strong>Sum grid:</strong> switch numbers off until all sums are right, on 3 by 3 squares</li>
+<li><strong>Big sum grid:</strong> the same on 4 by 4 squares</li>
+<li><strong>Tone pad:</strong> an instrument that remembers what you play</li>
+<li><strong>Daily puzzle:</strong> a light switch, a path or a sum grid, chosen by the date on this computer. It is the same for everyone on that day and needs no network.</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well the computer plays Four in a line.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long it waits before its turn.</li>
+<li><strong>Size of the line game:</strong> 5; 4. At first 5.</li>
+<li><strong>Size of the light and path puzzles:</strong> 4; 5; 6. At first 4.</li>
+<li><strong>Signal speed:</strong> slow; regular; fast. At first regular.</li>
+<li><strong>Tempo of the tone pad:</strong> slow; regular; fast. At first regular.</li>
+<li><strong>Practice:</strong> Magic square, free; Slow recall; Small light switch.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h3 id="four-in-a-line">Four in a line</h3>
+<p>Two players take turns to mark a square. The first with four in a line wins: across, down or slanting. The grid is 5 by 5, or 4 by 4.</p>
+<p>Go to a square with the arrows and press Enter. G reads the grid, and R tells the last moves. You play X, and the computer plays O. With two players, X starts.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Go to another square</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Press this square</td></tr>
+<tr><th scope="row">Home</th><td>Go to the first square</td></tr>
+<tr><th scope="row">G</th><td>The whole grid, row by row</td></tr>
+<tr><th scope="row">L</th><td>This square</td></tr>
+<tr><th scope="row">S</th><td>Score or moves</td></tr></tbody></table>
+<h3 id="signal-recall">Signal recall</h3>
+<p>Five signals come in a row, and you repeat them with the keys 1 to 5. After each right answer the row starts again and is one longer. One mistake ends the game.</p>
+<p>Each signal has its own note and its own number of beats: signal 3 is three quick beats. The backward game wants the last signal first.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1 to 5</th><td>Repeat a signal</td></tr>
+<tr><th scope="row">Enter</th><td>Start</td></tr>
+<tr><th scope="row">S</th><td>How long the row is</td></tr></tbody></table>
+<h3 id="light-switch">Light switch</h3>
+<p>Make all squares dark. A press turns over that square and the ones above, below, left and right of it: on becomes off, and off becomes on.</p>
+<p>Every puzzle can be solved, because it was made by pressing squares. The order never matters, and pressing a square twice changes nothing. X starts the same puzzle again.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Go to another square</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Press this square</td></tr>
+<tr><th scope="row">Home</th><td>Go to the first square</td></tr>
+<tr><th scope="row">G</th><td>The whole grid, row by row</td></tr>
+<tr><th scope="row">L</th><td>This square</td></tr>
+<tr><th scope="row">S</th><td>Score or moves</td></tr>
+<tr><th scope="row">X</th><td>The same puzzle from the start</td></tr></tbody></table>
+<h3 id="number-target">Number target</h3>
+<p>Numbers come from a bag that has 1 to 9 twice. Keep a number or skip it. The numbers you keep are added up. Come as close to the target as you can, but never go over it.</p>
+<p>You see eight numbers at most. Exactly on the target gives 20 points. One below gives 9, two below 8, and so on. Over it gives none. A game has five rounds.</p>
+<p>K or Enter keeps the number, X skips it, and E ends the round.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">K or Enter</th><td>Keep the number</td></tr>
+<tr><th scope="row">X</th><td>Skip the number</td></tr>
+<tr><th scope="row">E</th><td>End the round</td></tr>
+<tr><th scope="row">S</th><td>Target, total and score</td></tr>
+<tr><th scope="row">K after a round, or Enter</th><td>Next round</td></tr></tbody></table>
+<h3 id="signal-paths">Signal paths</h3>
+<p>Walk from the top left corner to the bottom right corner. Each square has a number from 1 to 3. You start on a 1, and your steps must go on 2, 3, 1, 2, 3 and so on.</p>
+<p>Go to a square next to the end of your path and press Enter. You cannot use a square twice. Pressing the square before the end takes one step back. There is always a way, but there are dead ends.</p>
+<p>P tells your path and the number you need.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Go to another square</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Press this square</td></tr>
+<tr><th scope="row">Home</th><td>Go to the first square</td></tr>
+<tr><th scope="row">G</th><td>The whole grid, row by row</td></tr>
+<tr><th scope="row">L</th><td>This square</td></tr>
+<tr><th scope="row">S</th><td>Score or moves</td></tr>
+<tr><th scope="row">P</th><td>Your path and the next number</td></tr></tbody></table>
+<h3 id="sum-grid">Sum grid</h3>
+<p>This puzzle is new. Every square has a number from 1 to 9, and all are on. Switch some off, until the numbers that are on give the sum that is asked for in every row and every column.</p>
+<p>Enter switches a square off or on again. T tells the sums, and what you have now.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Go to another square</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Press this square</td></tr>
+<tr><th scope="row">Home</th><td>Go to the first square</td></tr>
+<tr><th scope="row">G</th><td>The whole grid, row by row</td></tr>
+<tr><th scope="row">L</th><td>This square</td></tr>
+<tr><th scope="row">S</th><td>Score or moves</td></tr>
+<tr><th scope="row">T</th><td>The sums of the rows and columns</td></tr></tbody></table>
+<h3 id="tone-pad">Tone pad</h3>
+<p>An instrument with ten notes. Play with the keys 1 to 9 and 0. It remembers up to 60 notes.</p>
+<p>P plays them back at an even beat, and P again stops. The tempo is in Options. Delete takes away the last note, and X clears all. There are no tunes in it, only what you play.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1 to 9, and 0</th><td>Play a note</td></tr>
+<tr><th scope="row">P or Enter</th><td>Play back</td></tr>
+<tr><th scope="row">Delete</th><td>Take away the last note</td></tr>
+<tr><th scope="row">X</th><td>Clear all</td></tr>
+<tr><th scope="row">S</th><td>How many notes it has</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Magic square, free:</strong> the Magic Square, but it goes on after you found it</li>
+<li><strong>Slow recall:</strong> signal recall at the slowest speed, without a high score</li>
+<li><strong>Small light switch:</strong> light switch on 3 by 3 squares</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Merlin</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Merlin by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. The first game is Tic-Tac-Toe.</li>
+<li>Press 5. You hear the note of button 5, and then that it is yours.</li>
+<li>Press C, for Computer Turn. Merlin's button sounds, and its number is spoken.</li>
+<li>L tells all the lights at any time, and S who has which squares.</li>
+<li>To hear another game, press N and then a number from 1 to 6.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="buttons-and-notes">Buttons and notes</h3>
+<p>Every button has a note of its own, from 1, the lowest, to 10, the highest. 0 is only a tick. In Echo these notes are the whole game, and the buttons are not spoken, because a sighted player gets only the lights. If you are not used to notes, start with a tune of one or two, or with Signal recall in the extended games, where each signal also has its number of beats.</p>
+<p>Steady and blinking lights are told in words. In the picture a blinking light also has a yellow ring.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">Buttons 1 to 10</th><td>Ten notes, going up</td></tr>
+<tr><th scope="row">Button 0</th><td>A dull tick</td></tr>
+<tr><th scope="row">Signals 1 to 5</th><td>One to five beats, each on its own note</td></tr>
+<tr><th scope="row">Wrong</th><td>A low buzz</td></tr>
+<tr><th scope="row">You win</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose</th><td>Four falling notes</td></tr>
+<tr><th scope="row">A tie</th><td>Three equal notes</td></tr>
+<tr><th scope="row">A light goes on or off</th><td>A slide up or down</td></tr>
+<tr><th scope="row">That does nothing now</th><td>A low thump</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-merlin/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

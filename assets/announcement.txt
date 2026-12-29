@@ -1,0 +1,5 @@
+Welcome to LED Merlin! The red machine of nineteen seventy-eight is back, with
+eleven lights and six games. Echo its tunes, break its bank, and find its
+secret number.
+
+It is Merlin's turn. Is it yours?

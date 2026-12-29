@@ -1,0 +1,17 @@
+# Changelog
+
+The version is in `main.py` and `pyproject.toml`, and a test checks that they
+match.
+
+## 1.0.0, 29 December 2026
+
+The first version. The automatic tests pass, but blind players have not tested
+it yet, and their reports are very welcome.
+
+- All six games of the machine of 1978
+- Newer puzzles: Four in a line, Signal recall, Light switch, Number target,
+  Signal paths, Sum grid and a tone pad
+- A daily puzzle that needs no network
+- Speech through JAWS, NVDA, other screen readers or Windows
+- Practice, sound lessons and a sound quiz
+- Open source under the MIT License
