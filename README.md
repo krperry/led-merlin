@@ -331,6 +331,139 @@ Practice is in Options, when Game type is extended.
 - **Slow recall:** signal recall at the slowest speed, without a high score
 - **Small light switch:** light switch on 3 by 3 squares
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### Tic-Tac-Toe, Music Machine, Echo, Blackjack 13, Magic Square
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to one of the eleven buttons. A presses it. |
+| A | Press the button that you chose. If you chose none: Computer Turn. |
+| Right trigger | Computer Turn. |
+| B | Hit Me. |
+| X | The lights. |
+| Y | Where you are in the game. |
+| Left bumper | New Game: choose another of the six. |
+| Right bumper | Same Game: start this one again. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Press button 10. |
+
+### Mindbender
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to one of the eleven buttons. A presses it. |
+| A | Press the button that you chose. If you chose none: Computer Turn. |
+| Right trigger | Computer Turn. |
+| B | Hit Me. |
+| X | The lights. |
+| Y | Your guesses. |
+| Left bumper | New Game: choose another of the six. |
+| Right bumper | Same Game: start this one again. |
+| Left trigger | Where you are in the game. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Press button 10. |
+
+### Four in a line
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to another square. |
+| A | Press this square. |
+| X | This square. |
+| Y | The whole grid, row by row. |
+| Right bumper | Score or moves. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Go to the first square. |
+
+### Signal recall
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Repeat a signal. |
+| A | Type the character that you chose. If you chose none: Start. |
+| Right trigger | Start. |
+| Right bumper | How long the row is. |
+
+### Light switch
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to another square. |
+| A | Press this square. |
+| B | The same puzzle from the start. |
+| X | This square. |
+| Y | The whole grid, row by row. |
+| Right bumper | Score or moves. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Go to the first square. |
+
+### Number target
+
+| Control | What it does |
+| --- | --- |
+| A | Keep the number. |
+| B | Skip the number. |
+| Y | End the round. |
+| Right bumper | Target, total and score. |
+
+### Signal paths
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to another square. |
+| A | Press this square. |
+| B | Your path and the next number. |
+| X | This square. |
+| Y | The whole grid, row by row. |
+| Right bumper | Score or moves. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Go to the first square. |
+
+### Sum grid
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Go to another square. |
+| A | Press this square. |
+| B | The sums of the rows and columns. |
+| X | This square. |
+| Y | The whole grid, row by row. |
+| Right bumper | Score or moves. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Go to the first square. |
+
+### Tone pad
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Play a note. |
+| A | Type the character that you chose. If you chose none: Play back. |
+| Right trigger | Play back. |
+| B | Take away the last note. |
+| X | Clear all. |
+| Right bumper | How many notes it has. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Merlin`.
@@ -394,6 +527,8 @@ on Linux and macOS, but that has not been tried.
 - `handheld.py`: their keys, words and sounds
 - `game.py`: the rules of the extended puzzles
 - `extended.py`: their keys, words and sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `tablesounds.py`: sounds that several games share
 - `players.py`: one running game, and the app around it
