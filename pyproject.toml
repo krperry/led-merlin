@@ -1,6 +1,6 @@
 [project]
 name = "led-merlin"
-version = "1.0.0"
+version = "1.1.0"
 description = "Parker Brothers' Merlin of 1978 and newer LED puzzles for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
